@@ -252,7 +252,7 @@ filled in place; recording to an already-populated armed track creates a new
 take track so nothing is overwritten. The footer shows the recording duration.
 See [Recording](docs/RECORDING.md).
 
-![Recording](../docs/images/recording.png)
+![Recording](./docs/images/recording.png)
 
 ### Settings
 
@@ -261,7 +261,7 @@ dark and light themes. Changes are saved immediately to
 `$XDG_CONFIG_HOME/vwave/settings.json` (or `~/.config/vwave/settings.json`).
 See [Settings](docs/SETTINGS.md).
 
-![Settings](../docs/images/settings.png)
+![Settings](./docs/images/settings.png)
 
 ## Command line
 
